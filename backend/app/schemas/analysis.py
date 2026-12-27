@@ -46,7 +46,7 @@ class StepAnalysisResponse(BaseModel):
         description="Must be set to True if uncertainties exist, confidence is unknown, or reversible_flag is False."
     )
     model_used: str = Field(
-        default="gemini-2.5-flash",
+        default="gemini-3.5-flash-lite",
         description="Identifier of model executing inference.",
     )
     is_mock: bool = Field(

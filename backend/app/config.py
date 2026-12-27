@@ -36,7 +36,7 @@ class Settings:
     def __init__(self) -> None:
         self.use_mock_ai: bool = _env_bool("USE_MOCK_AI", True)
         self.gemini_api_key: str | None = os.getenv("GEMINI_API_KEY") or None
-        self.gemini_model: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.gemini_model: str = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
         self.analyze_rate_limit: str = os.getenv("ANALYZE_RATE_LIMIT", "20/minute")
         self.cors_origins: list[str] = _env_list(
             "CORS_ORIGINS",

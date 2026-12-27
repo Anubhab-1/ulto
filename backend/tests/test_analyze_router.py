@@ -118,11 +118,11 @@ def test_real_mode_routes_through_gemini_service(
                     "suggested_reassembly": "Suggestion: reseat the top cover plate.",
                     "reversible_flag": True,
                     "review_required": False,
-                    "model_used": "gemini-2.5-flash",
+                    "model_used": "gemini-3.5-flash-lite",
                     "is_mock": False,
                 }
             ),
-            "gemini-2.5-flash",
+            "gemini-3.5-flash-lite",
         )
         return gemini_service.AIResult(analysis=analysis, tokens_input=1200, tokens_output=180)
 
@@ -131,7 +131,7 @@ def test_real_mode_routes_through_gemini_service(
     assert res.status_code == 200
     body = res.json()
     assert body["is_mock"] is False
-    assert body["model_used"] == "gemini-2.5-flash"
+    assert body["model_used"] == "gemini-3.5-flash-lite"
     # Guard: uncertainty forces review_required even when the model said false.
     assert body["review_required"] is True
     assert body["fastener_observation"]["visible_count"] is None
@@ -154,14 +154,14 @@ def test_gemini_error_maps_to_502(client: TestClient, monkeypatch: pytest.Monkey
 
 def test_parse_model_output_rejects_invalid_json() -> None:
     with pytest.raises(gemini_service.AIValidationError):
-        gemini_service.parse_model_output("not json", "gemini-2.5-flash")
+        gemini_service.parse_model_output("not json", "gemini-3.5-flash-lite")
     with pytest.raises(gemini_service.AIValidationError):
-        gemini_service.parse_model_output(None, "gemini-2.5-flash")
+        gemini_service.parse_model_output(None, "gemini-3.5-flash-lite")
     with pytest.raises(gemini_service.AIValidationError):
         # confidence value outside the allowed literal set
         gemini_service.parse_model_output(
             json.dumps({"observed_action": "x", "visible_changes": [], "fastener_observation": {"visible_count": 1, "confidence": "certain", "note": "n"}, "affected_region_hint": "x", "uncertainties": [], "suggested_reassembly": "x", "reversible_flag": True, "review_required": False}),
-            "gemini-2.5-flash",
+            "gemini-3.5-flash-lite",
         )
 
 
