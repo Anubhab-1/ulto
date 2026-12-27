@@ -1,0 +1,8 @@
+{
+  "siteId": "e821df5f-a75b-4594-94d8-0f5c07b9e707",
+  "name": "Ulto",
+  "productionUrl": "https://ulto-fjd7kn.freebuff.site",
+  "previewUrl": "https://ulto-fjd7kn-preview.freebuff.site",
+  "manifest": "deploy.json",
+  "note": "Static frontend only. /api/* and /health return 503 from site/worker.mjs."
+}

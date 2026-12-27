@@ -1,0 +1,12 @@
+{
+  "name": "Ulto — Repair Memory",
+  "short_name": "Ulto",
+  "description": "Assisted repair-memory and disassembly traceability. Take it apart without losing the path back.",
+  "theme_color": "#EB6534",
+  "background_color": "#FDFFFC",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

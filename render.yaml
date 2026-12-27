@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ulto-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: USE_MOCK_AI
+        value: "true"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: ANALYZE_RATE_LIMIT
+        value: 20/minute
+      - key: CORS_ORIGINS
+        value: '["https://ulto-fjd7kn.freebuff.site","http://localhost:5173"]'

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-26T15:42:10.000Z",
+  "app": "ulto",
+  "session": {
+    "id": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+    "title": "Mechanical gaming keyboard — rear cover and cable",
+    "objectCategory": "Consumer Electronics",
+    "deviceModel": "KB-87 rev B",
+    "operatorName": "Anubhab",
+    "captureMode": "live",
+    "status": "completed",
+    "safetyConfirmedAt": "2026-12-26T14:02:00.000Z",
+    "roiConfig": { "x": 0.08, "y": 0.1, "width": 0.84, "height": 0.78 },
+    "trayGridConfig": { "rows": 2, "cols": 4 },
+    "createdAt": "2026-12-26T14:02:00.000Z",
+    "updatedAt": "2026-12-26T15:30:00.000Z"
+  },
+  "steps": [
+    {
+      "id": "0a0d5a3e-1111-4a11-9a11-111111111111",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "sequence": 1,
+      "beforeAssetId": "asset-baseline-0001",
+      "afterAssetId": "asset-after-0001",
+      "closeupAssetIds": ["asset-closeup-0001"],
+      "state": "edited",
+      "triggerSource": "auto_state_machine",
+      "aiSuggestion": {
+        "observed_action": "Four chassis screws removed from rear cover corners",
+        "visible_changes": [
+          "Screw heads no longer visible at the four corners",
+          "Rear cover edges lifted slightly from chassis"
+        ],
+        "fastener_observation": {
+          "visible_count": 4,
+          "confidence": "high",
+          "note": "Phillips-style drive heads visible on removed fasteners"
+        },
+        "affected_region_hint": "perimeter corners",
+        "uncertainties": [],
+        "suggested_reassembly": "Refit the four chassis screws into the rear cover corners and tighten evenly",
+        "reversible_flag": true,
+        "review_required": false,
+        "model_used": "mock-provider-v1",
+        "is_mock": true
+      },
+      "confirmedAction": "Four rear chassis screws removed (2 top, 2 bottom corners)",
+      "operatorNotes": "Top-left screw was slightly stiff; threads are intact.",
+      "isReversible": true,
+      "changeScore": 21.7,
+      "createdAt": "2026-12-26T14:05:12.000Z",
+      "updatedAt": "2026-12-26T14:05:30.000Z"
+    },
+    {
+      "id": "0a0d5a3e-2222-4a22-9a22-222222222222",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "sequence": 2,
+      "beforeAssetId": "asset-after-0001",
+      "afterAssetId": "asset-after-0002",
+      "closeupAssetIds": [],
+      "state": "confirmed",
+      "triggerSource": "voice",
+      "aiSuggestion": {
+        "observed_action": "Rear cover plate lifted from chassis and set aside",
+        "visible_changes": ["Cover separated from chassis", "Exposed circuit board visible"],
+        "fastener_observation": {
+          "visible_count": null,
+          "confidence": "unknown",
+          "note": "Fastener recesses are shadowed in this frame"
+        },
+        "affected_region_hint": "top edge",
+        "uncertainties": ["Shadow along the lower seam hides any clips"],
+        "suggested_reassembly": "Suggestion: lower the rear cover onto the chassis and press the top edge clips gently",
+        "reversible_flag": true,
+        "review_required": true,
+        "model_used": "mock-provider-v1",
+        "is_mock": true
+      },
+      "confirmedAction": "Rear cover plate lifted off and set aside",
+      "operatorNotes": "",
+      "isReversible": true,
+      "reassemblyWarning": "",
+      "changeScore": 30.4,
+      "createdAt": "2026-12-26T14:09:48.000Z",
+      "updatedAt": "2026-12-26T14:10:02.000Z"
+    },
+    {
+      "id": "0a0d5a3e-3333-4a33-9a33-333333333333",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "sequence": 3,
+      "beforeAssetId": "asset-after-0002",
+      "afterAssetId": "asset-after-0003",
+      "closeupAssetIds": [],
+      "state": "confirmed",
+      "triggerSource": "auto_state_machine",
+      "confirmedAction": "Ribbon cable connector unlatched and cable detached from main board",
+      "operatorNotes": "Latch flips upward. Do not pull on the ribbon itself during reassembly.",
+      "isReversible": false,
+      "reassemblyWarning": "Plastic latch is brittle — lift it gently and seat the ribbon fully before pressing the latch down.",
+      "changeScore": 18.9,
+      "createdAt": "2026-12-26T14:14:41.000Z",
+      "updatedAt": "2026-12-26T14:15:00.000Z"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-0001",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "sourceStepId": "0a0d5a3e-1111-4a11-9a11-111111111111",
+      "label": "Housing screws (Phillips)",
+      "partType": "fastener_group",
+      "quantity": 4,
+      "trayCellCode": "A1",
+      "verificationState": "user_confirmed",
+      "reconciledInReassembly": true
+    },
+    {
+      "id": "part-0002",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "sourceStepId": "0a0d5a3e-2222-4a22-9a22-222222222222",
+      "label": "Rear cover plate",
+      "partType": "cover",
+      "quantity": 1,
+      "trayCellCode": "B1",
+      "verificationState": "user_confirmed",
+      "reconciledInReassembly": true
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "dep-0001",
+      "sessionId": "5c1f0c1e-8a2f-4c62-9c11-0a1b2c3d4e5f",
+      "fromStepId": "0a0d5a3e-2222-4a22-9a22-222222222222",
+      "toStepId": "0a0d5a3e-3333-4a33-9a33-333333333333",
+      "dependencyType": "alignment_critical",
+      "note": "Seat the ribbon cable before lowering the rear cover so the cable is not pinched."
+    }
+  ]
+}
